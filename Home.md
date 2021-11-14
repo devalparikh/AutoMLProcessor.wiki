@@ -1,5 +1,3 @@
-Welcome to the AutoMLProcessor wiki!
-
 ## Big Picture
 
 Enable ML Engineers / Data Scientists to use our platform and services to have a low code/code generation solution that saves hours of manual work when developing ML models. 
