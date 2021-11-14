@@ -33,6 +33,22 @@ Users can upload datasets and perform pre-processing, training, validation, mode
 * Deploy to AWS Lambda function as usable endpoint
 * Also consider other cloud providers
 
+## User Experience
+The user should be able to come in with their own dataset and be able to get up to speed very quickly in terms of understanding their data. 
+
+The workflow should go in the following order:
+
+1. User logs in and should be presented with a page to upload their data. 
+2. User uploads dataset and is now presented with statistics of their data. This step should not be too overwhelming but should provide the user with a basic summary of their data such as frequency counts, range of data, prominent correlations, etc.
+3. User should be prompted to click or scroll to the next step which is preprocessing.
+4. User should see a variety of preprocessing toggles to be applied to their dataset which should show live changes to random data rows/columns for examples of outcome. 
+- Example 1: user clicks the train test split which shows their dataset being randomly split into a ratio that they specify or a default value. 
+- Example 2: user clicks on tokenize toggle button that shows a sentence being split up into an array of words that make up that sentence.
+
+5. User should be able to advance to the training section of the application where they will be able to select what algorithm they would like to run and train their model on with their new preprocessed dataset. It would be nice to show them the use cases for each of the algorithms so they can select one to the best of their needs. It may also be a nice feature to add a way to show them estimated time of training required for each model type. User should also be able to select multiple models that they would like to produce from different algorithms. User should also be able to create their own Neural Networks or algorithms by some form of UI.
+
+6. User should be able to have a dashboard page of their dataset's training progress across all their selected algorithms. They should be able to check the progress and results of all of their choices at one glance without having to navigate excessively. 
+
 ## Roadmap
 * Stage 1: MVP (Computations happen on our local machines)
 * Stage 2: Deployment (Computations happen on the cloud)
