@@ -32,3 +32,8 @@ Users can upload datasets and perform pre-processing, training, validation, mode
 ### Deployment
 * Deploy to AWS Lambda function as usable endpoint
 * Also consider other cloud providers
+
+## Roadmap
+* Stage 1: MVP (Computations happen on our local machines)
+* Stage 2: Deployment (Computations happen on the cloud)
+* Stage 3: Customers (Computations are done in individual instances per customer)### 
