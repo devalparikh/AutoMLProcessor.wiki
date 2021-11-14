@@ -47,7 +47,11 @@ The workflow should go in the following order:
 
 5. User should be able to advance to the training section of the application where they will be able to select what algorithm they would like to run and train their model on with their new preprocessed dataset. It would be nice to show them the use cases for each of the algorithms so they can select one to the best of their needs. It may also be a nice feature to add a way to show them estimated time of training required for each model type. User should also be able to select multiple models that they would like to produce from different algorithms. User should also be able to create their own Neural Networks or algorithms by some form of UI.
 
-6. User should be able to have a dashboard page of their dataset's training progress across all their selected algorithms. They should be able to check the progress and results of all of their choices at one glance without having to navigate excessively. 
+6. User should be able to have a dashboard page of their dataset's training progress across all their selected algorithms. They should be able to check the progress and results of all of their choices at one glance without having to navigate excessively. User should be able to look at all the metrics in more detail for each model that has been trained and be able to update parameters or retrain with other changes they wish to make. 
+
+7. User should be able to have the option to deploy their model to an API through the click of a button. If they wish to have a working endpoint for their model, then the user should be able to click "Deploy Model" on their favorable one and be able to receive an endpoint through Lambda (or any other way) to use in their own projects.
+
+8. User should now be able to go back to this dataset's progress and revisit any aspect of the progress from preprocessing to model selection. They should also have the ability to start a new pipeline for a different dataset that they wish to repeat these steps with. 
 
 ## Roadmap
 * Stage 1: MVP (Computations happen on our local machines)
